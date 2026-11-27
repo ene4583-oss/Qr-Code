@@ -3,8 +3,8 @@
     "basis": "GD007",
     "language": "English",
     "sections": 9,
-    "main_body_paragraph_words_en": 6263,
-    "main_body_han_zh": 6773,
+    "main_body_paragraph_words_en": 6720,
+    "main_body_han_zh": 8055,
     "styles_preserved": true,
     "chapter_bookmarks": [
       "ch1",
@@ -13,16 +13,23 @@
       "ch4",
       "ch5"
     ],
-    "total_preview_pages": 55,
-    "chapters_1_to_3_preview_pages": 33,
-    "contents_cached": true
+    "total_preview_pages": 59,
+    "chapters_1_to_3_preview_pages": 34,
+    "contents_cached": true,
+    "confirmed_supervisor_roles": [
+      "Director",
+      "IT Technician"
+    ],
+    "requested_completion_milestone": "2026-12-29",
+    "future_narrative": "Past-tense prewriting highlighted yellow; verify after actual events",
+    "weekly_allocation": "13 weeks, 2026-10-12 to 2027-01-09"
   },
   "GD007_QR_Inventory_Report_Chinese_2026.docx": {
     "basis": "GD007",
     "language": "Chinese",
     "sections": 9,
-    "main_body_paragraph_words_en": 6263,
-    "main_body_han_zh": 6773,
+    "main_body_paragraph_words_en": 6720,
+    "main_body_han_zh": 8055,
     "styles_preserved": true,
     "chapter_bookmarks": [
       "ch1",
@@ -31,16 +38,23 @@
       "ch4",
       "ch5"
     ],
-    "total_preview_pages": 53,
-    "chapters_1_to_3_preview_pages": 30,
-    "contents_cached": true
+    "total_preview_pages": 60,
+    "chapters_1_to_3_preview_pages": 33,
+    "contents_cached": true,
+    "confirmed_supervisor_roles": [
+      "Director",
+      "IT Technician"
+    ],
+    "requested_completion_milestone": "2026-12-29",
+    "future_narrative": "Past-tense prewriting highlighted yellow; verify after actual events",
+    "weekly_allocation": "13 weeks, 2026-10-12 to 2027-01-09"
   },
   "GD008_QR_Inventory_Report_English_2026.docx": {
     "basis": "GD008",
     "language": "English",
     "sections": 9,
-    "main_body_paragraph_words_en": 6263,
-    "main_body_han_zh": 6773,
+    "main_body_paragraph_words_en": 6720,
+    "main_body_han_zh": 8055,
     "styles_preserved": true,
     "chapter_bookmarks": [
       "ch1",
@@ -49,16 +63,23 @@
       "ch4",
       "ch5"
     ],
-    "total_preview_pages": 56,
-    "chapters_1_to_3_preview_pages": 33,
-    "contents_cached": true
+    "total_preview_pages": 60,
+    "chapters_1_to_3_preview_pages": 34,
+    "contents_cached": true,
+    "confirmed_supervisor_roles": [
+      "Director",
+      "IT Technician"
+    ],
+    "requested_completion_milestone": "2026-12-29",
+    "future_narrative": "Past-tense prewriting highlighted yellow; verify after actual events",
+    "weekly_allocation": "13 weeks, 2026-10-12 to 2027-01-09"
   },
   "GD008_QR_Inventory_Report_Chinese_2026.docx": {
     "basis": "GD008",
     "language": "Chinese",
     "sections": 9,
-    "main_body_paragraph_words_en": 6263,
-    "main_body_han_zh": 6773,
+    "main_body_paragraph_words_en": 6720,
+    "main_body_han_zh": 8055,
     "styles_preserved": true,
     "chapter_bookmarks": [
       "ch1",
@@ -67,8 +88,15 @@
       "ch4",
       "ch5"
     ],
-    "total_preview_pages": 54,
-    "chapters_1_to_3_preview_pages": 30,
-    "contents_cached": true
+    "total_preview_pages": 61,
+    "chapters_1_to_3_preview_pages": 33,
+    "contents_cached": true,
+    "confirmed_supervisor_roles": [
+      "Director",
+      "IT Technician"
+    ],
+    "requested_completion_milestone": "2026-12-29",
+    "future_narrative": "Past-tense prewriting highlighted yellow; verify after actual events",
+    "weekly_allocation": "13 weeks, 2026-10-12 to 2027-01-09"
   }
 }

@@ -1,11 +1,27 @@
-# QR inventory internship report — 27 November 2026
+# 二维码库存网站实习报告——学生语气修订版
 
-Four editable Word reports, with PDF previews in `pdf/`: GD007-aligned English and Chinese; GD008-template English and Chinese. GD007 itself is a guideline and was not edited.
+四份可编辑 Word 文件：GD007 要求编排的中、英文报告；GD008 原模板编排的中、英文报告。`pdf/` 为预览版本。GD007 指南原文件未修改。
 
-English Chapters 1–3 contain 6,263 prose words (excluding headings, captions and tables); their PDF body spans 33 pages. Chinese Chapters 1–3 contain 6,773 Han characters in the corresponding prose and span 30 pages. Chinese characters are not an English word count. Total documents exceed 40 pages because front matter, later chapters, references, logs and official assessment forms are additional to the specified main-body range. See validation.json for each file.
+## 这次修改
 
-Includes source-based company details, requirements, architecture, QR labels, actual reported customer feedback and revisions, local demonstration screenshots and a test/evidence register. Demonstration labels use an example destination, not live production QR codes.
+- 扩充公司背景，说明称重设备业务、办公室和外出学习环境。
+- 主管 Christopher Kong San Hor 同时担任 Director 和 IT Technician，也负责编程。他接到客户工作后交给学生，学生遇到问题会向他请教。
+- 用大学生第一人称说明学习、开发、问题和修改，减少上一版的编辑说明和专业化措辞。
+- 补充偶尔跟随主管外出学习秤具维修，以及协助办公室、打扫和整理；不声称学生独立完成维修，不编造具体维修故障或出访日期。
+- 整理 12 October 2026–09 January 2027 的 13 周建议分配。按学生指定，把 29 December 2026 设为项目阶段完成节点，30 December–09 January 写维护、反馈跟进和交接。
 
-GD008 source styles and section layouts are retained; content uses direct font/paragraph formatting for guideline requirements. Times New Roman 12 is assigned in Word, with SimSun for Chinese. PDF rendering used available substitute fonts; pagination can differ in Microsoft Word. Update all fields (Ctrl+A, F9) after editing; check final pagination before submission.
+## 黄色内容如何处理
 
-This is a project report as at 27 November, within the placement 12 October 2026–09 January 2027, not a claim that the full placement has ended. Future/unprovided weekly records remain unfilled. Check the suggested weekly allocation against actual attendance. The company logo, signatures, assessment scores, academic supervisor, full organisation chart and conflicting supervisor titles require appropriate company/student confirmation. No signature, acceptance or score is fabricated. Chinese translation is provided for reference; confirm the university's permitted submission language.
+黄色包括：需要核对或补充的资料、提交前删除的编辑提示，以及未来工作的过去式预写稿。今天是 27 November 2026；12 月和 1 月的过去式叙述不是已发生的证明。第 7 周跨越当前日期，也整周保守标黄。实际发生后核对，未发生或不符的内容必须改写或删除，不能只取消黄色。
+
+过去周次也是根据已描述活动作的建议分配，需按真实日志核对。外出学习及办公室工作没有固定指定到某一天。公共假期、请假和实际出勤须另核对。星期六至中午，星期日休息。
+
+公司 Logo、正式学位／系名、学校导师及需要时的完整公司架构仍由学生补充。主管双重职务已经确认，不再写成职位冲突。签名、印章、主管评语及评分由本人或授权人员完成，未代签或预填分数。辅助写作和代码工具的使用应按大学规定披露。
+
+## 格式与字数
+
+GD008 原样式定义和分节版面保留；正文直接设置 Times New Roman 12、1.5 倍行距和指南要求的段落格式，中文另指定中文字体。英文第 1–3 章叙述正文为 6,720 words；包括表格、标题和编辑提示的可提取文字约 7,618 空白分词。中文是对应参考译本，汉字数不是英文 word count，请以大学对提交语言的要求为准。
+
+各文件的第 1–3 章 PDF 预览均在 30–40 页范围内，具体见 validation.json。整份报告还含前置页、后续章节、参考资料、日志及官方评估表，因此总页数超过 40。黄色提示移除后应重新检查分页。
+
+PDF 使用可用替代字体渲染，因此在 Microsoft Word 中可能重新分页。修改后请 Ctrl+A、F9 更新目录，并核对最终页数、字体和表格。截图为本机演示资料，示例标签不用于实际库存扫码。
