@@ -1,0 +1,74 @@
+{
+  "GD007_QR_Inventory_Report_English_2026.docx": {
+    "basis": "GD007",
+    "language": "English",
+    "sections": 9,
+    "main_body_paragraph_words_en": 6263,
+    "main_body_han_zh": 6773,
+    "styles_preserved": true,
+    "chapter_bookmarks": [
+      "ch1",
+      "ch2",
+      "ch3",
+      "ch4",
+      "ch5"
+    ],
+    "total_preview_pages": 55,
+    "chapters_1_to_3_preview_pages": 33,
+    "contents_cached": true
+  },
+  "GD007_QR_Inventory_Report_Chinese_2026.docx": {
+    "basis": "GD007",
+    "language": "Chinese",
+    "sections": 9,
+    "main_body_paragraph_words_en": 6263,
+    "main_body_han_zh": 6773,
+    "styles_preserved": true,
+    "chapter_bookmarks": [
+      "ch1",
+      "ch2",
+      "ch3",
+      "ch4",
+      "ch5"
+    ],
+    "total_preview_pages": 53,
+    "chapters_1_to_3_preview_pages": 30,
+    "contents_cached": true
+  },
+  "GD008_QR_Inventory_Report_English_2026.docx": {
+    "basis": "GD008",
+    "language": "English",
+    "sections": 9,
+    "main_body_paragraph_words_en": 6263,
+    "main_body_han_zh": 6773,
+    "styles_preserved": true,
+    "chapter_bookmarks": [
+      "ch1",
+      "ch2",
+      "ch3",
+      "ch4",
+      "ch5"
+    ],
+    "total_preview_pages": 56,
+    "chapters_1_to_3_preview_pages": 33,
+    "contents_cached": true
+  },
+  "GD008_QR_Inventory_Report_Chinese_2026.docx": {
+    "basis": "GD008",
+    "language": "Chinese",
+    "sections": 9,
+    "main_body_paragraph_words_en": 6263,
+    "main_body_han_zh": 6773,
+    "styles_preserved": true,
+    "chapter_bookmarks": [
+      "ch1",
+      "ch2",
+      "ch3",
+      "ch4",
+      "ch5"
+    ],
+    "total_preview_pages": 54,
+    "chapters_1_to_3_preview_pages": 30,
+    "contents_cached": true
+  }
+}
