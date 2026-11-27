@@ -1,0 +1,58 @@
+{
+  "GD007_Corrected_English_2026.docx": {
+    "basis": "GD007",
+    "language": "English",
+    "sections": 9,
+    "main_body_paragraph_words_en": 6720,
+    "main_body_han_zh": 8055,
+    "styles_preserved": true,
+    "chapter_bookmarks": [
+      "ch1",
+      "ch2",
+      "ch3",
+      "ch4",
+      "ch5"
+    ],
+    "preview_total_pages": 56,
+    "chapters_1_to_3_preview_pages": 31,
+    "summary_one_paragraph_one_page": true,
+    "report_text_font": "Times New Roman 12; Chinese glyphs SimSun",
+    "paragraphs_justified": true,
+    "first_paragraph_indent_cm": 0,
+    "subsequent_paragraph_indent_cm": 1.27,
+    "subsection_gap_after_pt": 18,
+    "subsection_gap_before_pt": 18,
+    "assessment_forms_at_end": true,
+    "organisation_chart": "PENDING: full company chart required; partial supervision diagram explicitly labelled",
+    "student_declaration_signature": "PENDING: must be signed by student",
+    "future_entries": "Yellow past-tense prewriting retained; not factual completion evidence"
+  },
+  "GD007_Corrected_Chinese_2026.docx": {
+    "basis": "GD007",
+    "language": "Chinese",
+    "sections": 9,
+    "main_body_paragraph_words_en": 6720,
+    "main_body_han_zh": 8055,
+    "styles_preserved": true,
+    "chapter_bookmarks": [
+      "ch1",
+      "ch2",
+      "ch3",
+      "ch4",
+      "ch5"
+    ],
+    "preview_total_pages": 58,
+    "chapters_1_to_3_preview_pages": 32,
+    "summary_one_paragraph_one_page": true,
+    "report_text_font": "Times New Roman 12; Chinese glyphs SimSun",
+    "paragraphs_justified": true,
+    "first_paragraph_indent_cm": 0,
+    "subsequent_paragraph_indent_cm": 1.27,
+    "subsection_gap_after_pt": 18,
+    "subsection_gap_before_pt": 18,
+    "assessment_forms_at_end": true,
+    "organisation_chart": "PENDING: full company chart required; partial supervision diagram explicitly labelled",
+    "student_declaration_signature": "PENDING: must be signed by student",
+    "future_entries": "Yellow past-tense prewriting retained; not factual completion evidence"
+  }
+}
